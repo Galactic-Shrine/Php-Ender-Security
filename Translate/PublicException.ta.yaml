@@ -1,0 +1,5 @@
+ender.security.access_denied: "Access நிராகரிக்கப்பட்டது"
+ender.security.permission_names_invalid: "ஒரு உரிமம் பெயர் நியாயமானது."
+ender.security.permission_required: "ஒரு அனுமதி தேவைப்படுகிறது."
+ender.security.role_names_invalid: "ஒரு பெயர் அந்நிய செலாவணி."
+ender.security.role_required: "ஒரு வேலை தேவைப்படுகிறது."

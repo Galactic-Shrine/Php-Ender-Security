@@ -1,0 +1,5 @@
+ender.security.access_denied: "S' ha denegat l' accés."
+ender.security.permission_names_invalid: "Un nom de permís no és vàlid."
+ender.security.permission_required: "Es requereix un permís."
+ender.security.role_names_invalid: "Un nom de rol no és vàlid."
+ender.security.role_required: "Es requereix un paper."

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Adgang nægtet.</text>
+  <text key="ender.security.permission_names_invalid">Et godkendelsesnavn er ugyldigt.</text>
+  <text key="ender.security.permission_required">Der kræves tilladelse.</text>
+  <text key="ender.security.role_names_invalid">Et rollenavn er ugyldigt.</text>
+  <text key="ender.security.role_required">Der er behov for en rolle.</text>
+</translations>

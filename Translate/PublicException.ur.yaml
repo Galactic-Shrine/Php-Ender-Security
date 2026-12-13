@@ -1,0 +1,5 @@
+ender.security.access_denied: "رسائی نے انکار کر دیا."
+ender.security.permission_names_invalid: "ایک اجازت نامہ غیر منصفانہ ہے۔"
+ender.security.permission_required: "ایک اجازت لازمی ہے۔"
+ender.security.role_names_invalid: "ایک کردار نامناسب ہے."
+ender.security.role_required: "ایک کردار لازمی ہے ۔"

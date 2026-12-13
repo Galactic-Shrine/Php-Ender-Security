@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Tillgång nekad.",
+  "ender.security.permission_names_invalid": "Ett behörighetsnamn är ogiltigt.",
+  "ender.security.permission_required": "Ett tillstånd krävs.",
+  "ender.security.role_names_invalid": "Ett rollnamn är ogiltigt.",
+  "ender.security.role_required": "En roll krävs."
+}

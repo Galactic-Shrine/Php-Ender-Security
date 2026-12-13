@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Erişim reddedildi.",
+  "ender.security.permission_names_invalid": "Bir izin adı geçersizdir.",
+  "ender.security.permission_required": "Bir izin gereklidir.",
+  "ender.security.role_names_invalid": "Bir rol adı geçersizdir.",
+  "ender.security.role_required": "Bir rol gereklidir."
+}

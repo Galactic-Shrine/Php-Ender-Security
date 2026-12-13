@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Zugang verweigert.</text>
+  <text key="ender.security.permission_names_invalid">Ein Berechtigungsname ist ungültig.</text>
+  <text key="ender.security.permission_required">Eine Erlaubnis ist erforderlich.</text>
+  <text key="ender.security.role_names_invalid">Ein Rollenname ist ungültig.</text>
+  <text key="ender.security.role_required">Eine Rolle ist erforderlich.</text>
+</translations>

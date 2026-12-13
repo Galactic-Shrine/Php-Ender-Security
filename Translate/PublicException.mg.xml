@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Ny fidirana dia voafetra.</text>
+  <text key="ender.security.permission_names_invalid">Ny anaran&#x27;ny fahazoan-dalana dia tsy misy.</text>
+  <text key="ender.security.permission_required">Ny fahazoan-dàlana dia ilaina.</text>
+  <text key="ender.security.role_names_invalid">Ny anaran&#x27;ny mpilalao dia tsy misy.</text>
+  <text key="ender.security.role_required">Tsy maintsy misy ny anjara.</text>
+</translations>

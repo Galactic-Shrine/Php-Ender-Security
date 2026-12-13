@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Rochtain a dhiúltú.",
+  "ender.security.permission_names_invalid": "Tá ainm ceada neamhbhailí.",
+  "ender.security.permission_required": "Tá cead ag teastáil.",
+  "ender.security.role_names_invalid": "Tá rólainm neamhbhailí.",
+  "ender.security.role_required": "Tá ról ag teastáil."
+}

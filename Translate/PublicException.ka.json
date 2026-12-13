@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "მიმოხილვა არ ჩაწერილა.",
+  "ender.security.permission_names_invalid": "დასახელება არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს.",
+  "ender.security.permission_required": "გამოქვეყნებული გამოცდილება საჭიროა.",
+  "ender.security.role_names_invalid": "დასახელება არასოდეს არასოდეს არასოდეს არასოდეს არასოდეს.",
+  "ender.security.role_required": "Role-ის გამოცდილება საჭიროა."
+}

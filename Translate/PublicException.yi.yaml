@@ -1,0 +1,5 @@
+ender.security.access_denied: "אין די גישה."
+ender.security.permission_names_invalid: "דער שמו אין אישור."
+ender.security.permission_required: "אין די רשיון."
+ender.security.role_names_invalid: "דער שמו אין אפקט."
+ender.security.role_required: "זכות תפקיד איז."

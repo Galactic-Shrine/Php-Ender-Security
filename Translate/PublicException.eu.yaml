@@ -1,0 +1,5 @@
+ender.security.access_denied: "Sarbidea ukatuta."
+ender.security.permission_names_invalid: "Baimenaren izena ez da baliozkoa."
+ender.security.permission_required: "Baimena behar da."
+ender.security.role_names_invalid: "Rol-izen bat baliogabea da."
+ender.security.role_required: "Rol bat behar da."

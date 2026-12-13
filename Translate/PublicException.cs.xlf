@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="cs" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>Přístup zamítnut.</target></trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid" xml:space="preserve"><source>A permission name is invalid.</source><target>Jméno povolení je neplatné.</target></trans-unit>
+      <trans-unit id="ender.security.permission_required" xml:space="preserve"><source>A permission is required.</source><target>Povolení je vyžadováno.</target></trans-unit>
+      <trans-unit id="ender.security.role_names_invalid" xml:space="preserve"><source>A role name is invalid.</source><target>Název role je neplatný.</target></trans-unit>
+      <trans-unit id="ender.security.role_required" xml:space="preserve"><source>A role is required.</source><target>Je třeba role.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

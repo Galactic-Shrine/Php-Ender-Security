@@ -1,0 +1,5 @@
+ender.security.access_denied: "Adgang nægtet."
+ender.security.permission_names_invalid: "Et godkendelsesnavn er ugyldigt."
+ender.security.permission_required: "Der kræves tilladelse."
+ender.security.role_names_invalid: "Et rollenavn er ugyldigt."
+ender.security.role_required: "Der er behov for en rolle."

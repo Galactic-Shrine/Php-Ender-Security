@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Кирүү мүмкүнчүлүгү четке кагылган.",
+  "ender.security.permission_names_invalid": "Уруксаттын аталышы жараксыз.",
+  "ender.security.permission_required": "Уруксат талап кылынат.",
+  "ender.security.role_names_invalid": "Рольдун аталышы жараксыз.",
+  "ender.security.role_required": "Анын ролу талап кылынат."
+}

@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Přístup zamítnut.",
+  "ender.security.permission_names_invalid": "Jméno povolení je neplatné.",
+  "ender.security.permission_required": "Povolení je vyžadováno.",
+  "ender.security.role_names_invalid": "Název role je neplatný.",
+  "ender.security.role_required": "Je třeba role."
+}

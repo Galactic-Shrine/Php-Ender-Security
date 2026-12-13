@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">د انټرنیټ د رد.</text>
+  <text key="ender.security.permission_names_invalid">د تصدیق نام نښل کیږي.</text>
+  <text key="ender.security.permission_required">د اجازه اړتیا لري.</text>
+  <text key="ender.security.role_names_invalid">د کارنامې نام نښل کیږي.</text>
+  <text key="ender.security.role_required">د رنګ اړتیا لري.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Dùn Dè an Iar.</text>
+  <text key="ender.security.permission_names_invalid">Tha e a dèanamh permission.</text>
+  <text key="ender.security.permission_required">Tha e permission.</text>
+  <text key="ender.security.role_names_invalid">Tha mi a dèanamh an invalidity.</text>
+  <text key="ender.security.role_required">Tha an role àm.</text>
+</translations>

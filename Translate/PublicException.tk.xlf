@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied">
+        <source>ender.security.access_denied</source>
+        <target>Girmäge rugsat berilmedi.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid">
+        <source>ender.security.permission_names_invalid</source>
+        <target>Rugsadyň ady nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.permission_required">
+        <source>ender.security.permission_required</source>
+        <target>Rugsat zerur.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.role_names_invalid">
+        <source>ender.security.role_names_invalid</source>
+        <target>Roluň ady nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.role_required">
+        <source>ender.security.role_required</source>
+        <target>Rol zerur.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

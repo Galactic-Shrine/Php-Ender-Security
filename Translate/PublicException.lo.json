@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "ການສື່ຫຍໍ້ຂອງ :",
+  "ender.security.permission_names_invalid": "ລະຫັດສະດວກສະບາຍແມ່ນ invalid.",
+  "ender.security.permission_required": "ສະຫນັບສະຫນູນທີ່ຕ້ອງການ.",
+  "ender.security.role_names_invalid": "ການນໍາສະເຫນີການນໍາສະເຫນີຂອງການນໍາສະເຫນີຂອງການນໍາສະເຫນີ.",
+  "ender.security.role_required": "ການຄາດຄະເນດິນຟ້າອິນເຕີເນັດ"
+}

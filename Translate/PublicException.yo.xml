@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Iṣakoso ni ibamu.</text>
+  <text key="ender.security.permission_names_invalid">A titun ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.security.permission_required">O ti wa ni a ti wa ni a ti wa ni a ti wa.</text>
+  <text key="ender.security.role_names_invalid">Iṣakoso ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a ti a.</text>
+  <text key="ender.security.role_required">O ti wa ni a rolli.</text>
+</translations>

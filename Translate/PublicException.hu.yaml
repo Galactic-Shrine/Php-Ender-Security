@@ -1,0 +1,5 @@
+ender.security.access_denied: "Hozzáférés megtagadva."
+ender.security.permission_names_invalid: "Az engedély neve érvénytelen."
+ender.security.permission_required: "Engedélyt kell kérni."
+ender.security.role_names_invalid: "A szerepnév érvénytelen."
+ender.security.role_required: "Szükség van egy szerepre."

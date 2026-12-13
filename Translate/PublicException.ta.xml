@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Access நிராகரிக்கப்பட்டது</text>
+  <text key="ender.security.permission_names_invalid">ஒரு உரிமம் பெயர் நியாயமானது.</text>
+  <text key="ender.security.permission_required">ஒரு அனுமதி தேவைப்படுகிறது.</text>
+  <text key="ender.security.role_names_invalid">ஒரு பெயர் அந்நிய செலாவணி.</text>
+  <text key="ender.security.role_required">ஒரு வேலை தேவைப்படுகிறது.</text>
+</translations>

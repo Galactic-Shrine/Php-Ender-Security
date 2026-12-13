@@ -1,0 +1,5 @@
+ender.security.access_denied: "Достъпът отказан."
+ender.security.permission_names_invalid: "Името на разрешението е невалидно."
+ender.security.permission_required: "Необходимо е разрешение."
+ender.security.role_names_invalid: "Името на ролята е невалидно."
+ender.security.role_required: "Необходима е роля."

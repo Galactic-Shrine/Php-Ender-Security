@@ -1,0 +1,5 @@
+ender.security.access_denied: "Aðgangur var neitaður."
+ender.security.permission_names_invalid: "Námskeiðið er óþekkt."
+ender.security.permission_required: "Það er nauðsynlegt leyfi."
+ender.security.role_names_invalid: "Námskeiðin er óþekkt."
+ender.security.role_required: "Það er nauðsynlegt hlutverk."

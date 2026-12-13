@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Die toegang ontken.",
+  "ender.security.permission_names_invalid": "'N Name van die toestemming is vals.",
+  "ender.security.permission_required": "Daar is 'n toestemming nodig.",
+  "ender.security.role_names_invalid": "'n rolnaam is ongeldig.",
+  "ender.security.role_required": "Daar is 'n rol nodig."
+}

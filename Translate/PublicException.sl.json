@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Dostop zavrnjen.",
+  "ender.security.permission_names_invalid": "Ime dovoljenja je neveljavno.",
+  "ender.security.permission_required": "Dovoljenje je potrebno.",
+  "ender.security.role_names_invalid": "Ime vloge je neveljavno.",
+  "ender.security.role_required": "Potrebna je vloga."
+}

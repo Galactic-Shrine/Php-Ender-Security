@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Ukulungiswa.</text>
+  <text key="ender.security.permission_names_invalid">I-Name ye-Lisence ye-Name ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence.</text>
+  <text key="ender.security.permission_required">Ukucaciswa umzekelo.</text>
+  <text key="ender.security.role_names_invalid">I-Name ye-Role ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name.</text>
+  <text key="ender.security.role_required">I-Role ye-Role ye-Role ye-Role</text>
+</translations>

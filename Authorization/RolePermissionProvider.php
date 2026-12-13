@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Security\Authorization;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Security\Principal;
 use InvalidArgumentException;
 
@@ -16,10 +17,18 @@ final class RolePermissionProvider implements PermissionProviderInterface
     /** @param list<string> $Permissions */
     public function SetRole(string $Role, array $Permissions): void
     {
-        if ($Role === '') { throw new InvalidArgumentException('Role cannot be empty.'); }
+        if ($Role === '') {
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Role cannot be empty.'),
+                'ender.security.role_required',
+            );
+        }
         foreach ($Permissions as $Permission) {
             if (!is_string($Permission) || $Permission === '') {
-                throw new InvalidArgumentException('Permission names must be nonempty strings.');
+                throw ExceptionMessages::Attach(
+                    new InvalidArgumentException('Permission names must be nonempty strings.'),
+                    'ender.security.permission_names_invalid',
+                );
             }
         }
         $this->Mappings[$Role] = array_values(array_unique($Permissions));

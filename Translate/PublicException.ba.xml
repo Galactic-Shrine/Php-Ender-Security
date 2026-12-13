@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Ғаризаларҙы был отклонен.</text>
+  <text key="ender.security.permission_names_invalid">Ғаризаларҙы «Йәштәр-Инициатива-Үҫеш» (</text>
+  <text key="ender.security.permission_required">Исполнитель лицензион бар.</text>
+  <text key="ender.security.role_names_invalid">Исполнитель менән именем неверным.</text>
+  <text key="ender.security.role_required">Рәсүлебеҙ былай.</text>
+</translations>

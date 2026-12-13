@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Haku waxaa ka mid ah.</text>
+  <text key="ender.security.permission_names_invalid">Dhammaan oo ku saabsan ku saabsan la xiriir oo ku saabsan la xiriir oo ku saabsan la xiriir.</text>
+  <text key="ender.security.permission_required">Waxaan ku saabsan la xiriir.</text>
+  <text key="ender.security.role_names_invalid">Waxaan ku saabsan in aad aad aad u aad u aad u aad u aad u aad u aad u aad u aad u aad u aad u aad u aad u aad u aad u aad.</text>
+  <text key="ender.security.role_required">Waxaan ku dib ka mid ah ee rol.</text>
+</translations>

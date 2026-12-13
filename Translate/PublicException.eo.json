@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Aliro neis.",
+  "ender.security.permission_names_invalid": "La nomo de la permesilo estas malvalida.",
+  "ender.security.permission_required": "La permeso estas necesa.",
+  "ender.security.role_names_invalid": "Ĝia nomo estas malvalida.",
+  "ender.security.role_required": "La rolo estas necesa."
+}

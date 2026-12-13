@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Security;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Contracts\Identity\IdentifierInterface;
 use InvalidArgumentException;
 
@@ -18,7 +19,10 @@ final readonly class Principal
     {
         foreach ($Roles as $Role) {
             if (!is_string($Role) || $Role === '') {
-                throw new InvalidArgumentException('Role names must be nonempty strings.');
+                throw ExceptionMessages::Attach(
+                    new InvalidArgumentException('Role names must be nonempty strings.'),
+                    'ender.security.role_names_invalid',
+                );
             }
         }
         $this->Roles = array_values(array_unique($Roles));

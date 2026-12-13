@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="zh-Hant" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>存取遭拒。</target></trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid" xml:space="preserve"><source>A permission name is invalid.</source><target>權限名稱不合法。</target></trans-unit>
+      <trans-unit id="ender.security.permission_required" xml:space="preserve"><source>A permission is required.</source><target>需要得到批准。</target></trans-unit>
+      <trans-unit id="ender.security.role_names_invalid" xml:space="preserve"><source>A role name is invalid.</source><target>角色名稱無效。</target></trans-unit>
+      <trans-unit id="ender.security.role_required" xml:space="preserve"><source>A role is required.</source><target>有需要出一角色.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

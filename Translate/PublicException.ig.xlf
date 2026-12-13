@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>Ọ bụrụ na ị na-ekwu.</target></trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid" xml:space="preserve"><source>A permission name is invalid.</source><target>Ọ bụrụ na a na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ.</target></trans-unit>
+      <trans-unit id="ender.security.permission_required" xml:space="preserve"><source>A permission is required.</source><target>Ọ bụrụ na ị nwere ike ịbụ a permission.</target></trans-unit>
+      <trans-unit id="ender.security.role_names_invalid" xml:space="preserve"><source>A role name is invalid.</source><target>N&#x27;ihi na a n&#x27;ihi na a n&#x27;ihi na a n&#x27;ihi na a n&#x27;ihi na a.</target></trans-unit>
+      <trans-unit id="ender.security.role_required" xml:space="preserve"><source>A role is required.</source><target>Ọ bụrụ na ị na-ekwu a role.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

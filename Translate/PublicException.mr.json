@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "प्रवेश अस्वीकार करण्यात आले.",
+  "ender.security.permission_names_invalid": "एक अनुमति नावा अयोग्य आहे.",
+  "ender.security.permission_required": "एक अनुमति आवश्यक आहे.",
+  "ender.security.role_names_invalid": "एक भूमिका नावा अयोग्य आहे.",
+  "ender.security.role_required": "एक भूमिका आवश्यक आहे."
+}

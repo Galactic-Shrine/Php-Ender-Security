@@ -1,0 +1,5 @@
+ender.security.access_denied: "प्रवेश देना।"
+ender.security.permission_names_invalid: "अनुमति का नाम अमान्य है।"
+ender.security.permission_required: "अनुमति की आवश्यकता है।"
+ender.security.role_names_invalid: "एक भूमिका का नाम अमान्य है।"
+ender.security.role_required: "एक भूमिका की आवश्यकता होती है।"

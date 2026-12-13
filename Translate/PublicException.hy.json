@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Հաղթանակը հրաժարվել է.",
+  "ender.security.permission_names_invalid": "Անունը թույլ է անպայման.",
+  "ender.security.permission_required": "Անհրաժեշտ է թույլ տալ.",
+  "ender.security.role_names_invalid": "Աշխատանքային անունը անպայման է.",
+  "ender.security.role_required": "Աշխատանքը անհրաժեշտ է."
+}

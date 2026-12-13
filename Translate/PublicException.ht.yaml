@@ -1,0 +1,5 @@
+ender.security.access_denied: "Aksè te refuse."
+ender.security.permission_names_invalid: "Yon nimewo nan lisans se invalide."
+ender.security.permission_required: "Yon lisans se bezwen."
+ender.security.role_names_invalid: "Yon nom nan rol se inilè."
+ender.security.role_required: "Yon rol se bezwen."

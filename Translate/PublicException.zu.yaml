@@ -1,0 +1,5 @@
+ender.security.access_denied: "Ukubuyekeza."
+ender.security.permission_names_invalid: "Umthamo isikhwama isikhwama."
+ender.security.permission_required: "Umhlahlandlela isicelo."
+ender.security.role_names_invalid: "I-Name ye-Royal kuyinto isikhumba."
+ender.security.role_required: "I-Role kuyinto isicelo."

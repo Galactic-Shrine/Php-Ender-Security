@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Acesso negado.</text>
+  <text key="ender.security.permission_names_invalid">Um nome de permissão é inválido.</text>
+  <text key="ender.security.permission_required">Uma permissão é necessária.</text>
+  <text key="ender.security.role_names_invalid">Um nome de papel é inválido.</text>
+  <text key="ender.security.role_required">Um papel é necessário.</text>
+</translations>

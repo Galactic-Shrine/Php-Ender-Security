@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.security.access_denied">Girmäge rugsat berilmedi.</text>
+  <text key="ender.security.permission_names_invalid">Rugsadyň ady nädogry.</text>
+  <text key="ender.security.permission_required">Rugsat zerur.</text>
+  <text key="ender.security.role_names_invalid">Roluň ady nädogry.</text>
+  <text key="ender.security.role_required">Rol zerur.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Dat gëtt negéiert.</text>
+  <text key="ender.security.permission_names_invalid">D&#x27;Namen vun der Autorisatioun ass invalid.</text>
+  <text key="ender.security.permission_required">Et gëtt een Autorisatioun gebraucht.</text>
+  <text key="ender.security.role_names_invalid">D&#x27;Rollname ass invalid.</text>
+  <text key="ender.security.role_required">Et gëtt eng Rolle verpflichtet.</text>
+</translations>

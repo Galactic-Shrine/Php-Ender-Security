@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">प्रवेश अस्वीकार गरेको छ ।</text>
+  <text key="ender.security.permission_names_invalid">अनुमतिको नाम अयोग्य छ ।</text>
+  <text key="ender.security.permission_required">अनुमतिको आवश्यकता छ ।</text>
+  <text key="ender.security.role_names_invalid">एक नाम अयोग्य हो ।</text>
+  <text key="ender.security.role_required">एक भूमिका आवश्यक छ ।</text>
+</translations>

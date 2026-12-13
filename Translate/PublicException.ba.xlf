@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ba" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>Ғаризаларҙы был отклонен.</target></trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid" xml:space="preserve"><source>A permission name is invalid.</source><target>Ғаризаларҙы «Йәштәр-Инициатива-Үҫеш» (</target></trans-unit>
+      <trans-unit id="ender.security.permission_required" xml:space="preserve"><source>A permission is required.</source><target>Исполнитель лицензион бар.</target></trans-unit>
+      <trans-unit id="ender.security.role_names_invalid" xml:space="preserve"><source>A role name is invalid.</source><target>Исполнитель менән именем неверным.</target></trans-unit>
+      <trans-unit id="ender.security.role_required" xml:space="preserve"><source>A role is required.</source><target>Рәсүлебеҙ былай.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

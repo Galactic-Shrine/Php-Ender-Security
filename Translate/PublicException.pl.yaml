@@ -1,0 +1,5 @@
+ender.security.access_denied: "Odmowa dostępu."
+ender.security.permission_names_invalid: "Nazwa zezwolenia jest niepoprawna."
+ender.security.permission_required: "Wymagane jest pozwolenie."
+ender.security.role_names_invalid: "Nazwa roli jest niepoprawna."
+ender.security.role_required: "Potrzebna jest rola."

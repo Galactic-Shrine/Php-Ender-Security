@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Відхилено доступ.",
+  "ender.security.permission_names_invalid": "Ім'я дозволу недійсна.",
+  "ender.security.permission_required": "Обов'язковий дозвіл.",
+  "ender.security.role_names_invalid": "Назва ролі недійсна.",
+  "ender.security.role_required": "Необхідна роль."
+}

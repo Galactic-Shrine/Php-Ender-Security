@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">アクセスが拒否されました。</text>
+  <text key="ender.security.permission_names_invalid">許可名が無効です。</text>
+  <text key="ender.security.permission_required">許可が必要です。</text>
+  <text key="ender.security.role_names_invalid">役割名が無効です。</text>
+  <text key="ender.security.role_required">役割は必須です。</text>
+</translations>

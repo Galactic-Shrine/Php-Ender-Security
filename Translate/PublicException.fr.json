@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Accès refusé.",
+  "ender.security.permission_names_invalid": "Un nom d’autorisation est invalide.",
+  "ender.security.permission_required": "Une autorisation est requise.",
+  "ender.security.role_names_invalid": "Un nom de rôle est invalide.",
+  "ender.security.role_required": "Un rôle est requis."
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Sarbidea ukatuta.</text>
+  <text key="ender.security.permission_names_invalid">Baimenaren izena ez da baliozkoa.</text>
+  <text key="ender.security.permission_required">Baimena behar da.</text>
+  <text key="ender.security.role_names_invalid">Rol-izen bat baliogabea da.</text>
+  <text key="ender.security.role_required">Rol bat behar da.</text>
+</translations>

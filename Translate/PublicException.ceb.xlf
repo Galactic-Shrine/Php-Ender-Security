@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ceb" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>Kini ang access nga negasyon.</target></trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid" xml:space="preserve"><source>A permission name is invalid.</source><target>Ang usa ka ngalan sa mga permission mao ang invalid.</target></trans-unit>
+      <trans-unit id="ender.security.permission_required" xml:space="preserve"><source>A permission is required.</source><target>Ang mga permission mao ang kinahanglan.</target></trans-unit>
+      <trans-unit id="ender.security.role_names_invalid" xml:space="preserve"><source>A role name is invalid.</source><target>Ang ngalan mao ang invalid.</target></trans-unit>
+      <trans-unit id="ender.security.role_required" xml:space="preserve"><source>A role is required.</source><target>Ang mga role mao ang kailangan.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

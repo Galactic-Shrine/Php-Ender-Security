@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "การเข้าถึงถูกปฏิเสธ",
+  "ender.security.permission_names_invalid": "ชื่อที่อนุญาตไม่ถูกต้อง",
+  "ender.security.permission_required": "ต้องขออนุญาตก่อน",
+  "ender.security.role_names_invalid": "ชื่อบทบาทไม่ถูกต้อง",
+  "ender.security.role_required": "ต้องมีบทบาท"
+}

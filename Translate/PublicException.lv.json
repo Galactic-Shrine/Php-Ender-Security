@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Piekļuve liegta.",
+  "ender.security.permission_names_invalid": "Atļaujas nosaukums nav derīgs.",
+  "ender.security.permission_required": "Ir vajadzīga atļauja.",
+  "ender.security.role_names_invalid": "Lomu nosaukums nav derīgs.",
+  "ender.security.role_required": "Ir vajadzīga loma."
+}

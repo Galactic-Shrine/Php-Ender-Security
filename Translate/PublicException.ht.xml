@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Aksè te refuse.</text>
+  <text key="ender.security.permission_names_invalid">Yon nimewo nan lisans se invalide.</text>
+  <text key="ender.security.permission_required">Yon lisans se bezwen.</text>
+  <text key="ender.security.role_names_invalid">Yon nom nan rol se inilè.</text>
+  <text key="ender.security.role_required">Yon rol se bezwen.</text>
+</translations>

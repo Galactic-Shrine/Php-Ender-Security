@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Aksizni qaytadi.",
+  "ender.security.permission_names_invalid": "Bir lisans adı yetimlikdir.",
+  "ender.security.permission_required": "Bir izin o‘yadi.",
+  "ender.security.role_names_invalid": "Bir rol adı bilan valib.",
+  "ender.security.role_required": "Bir rollar lazım."
+}

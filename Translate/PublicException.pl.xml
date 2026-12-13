@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Odmowa dostępu.</text>
+  <text key="ender.security.permission_names_invalid">Nazwa zezwolenia jest niepoprawna.</text>
+  <text key="ender.security.permission_required">Wymagane jest pozwolenie.</text>
+  <text key="ender.security.role_names_invalid">Nazwa roli jest niepoprawna.</text>
+  <text key="ender.security.role_required">Potrzebna jest rola.</text>
+</translations>

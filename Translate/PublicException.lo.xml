@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">ການສື່ຫຍໍ້ຂອງ :</text>
+  <text key="ender.security.permission_names_invalid">ລະຫັດສະດວກສະບາຍແມ່ນ invalid.</text>
+  <text key="ender.security.permission_required">ສະຫນັບສະຫນູນທີ່ຕ້ອງການ.</text>
+  <text key="ender.security.role_names_invalid">ການນໍາສະເຫນີການນໍາສະເຫນີຂອງການນໍາສະເຫນີຂອງການນໍາສະເຫນີ.</text>
+  <text key="ender.security.role_required">ການຄາດຄະເນດິນຟ້າອິນເຕີເນັດ</text>
+</translations>

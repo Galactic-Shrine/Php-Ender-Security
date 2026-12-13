@@ -1,0 +1,5 @@
+ender.security.access_denied: "ප් රතික්ෂේප ලැබේ."
+ender.security.permission_names_invalid: "අවසර දීමාව අසාර්ථකයි."
+ender.security.permission_required: "අවසරයක් අවශ් ය වේ."
+ender.security.role_names_invalid: "රඟපාන නම අසාර්ථකයි."
+ender.security.role_required: "ප් රයෝගයක් අවශ් ය වේ."

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Security\Authorization;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Security\Exception\AccessDeniedException;
 use GalacticShrine\Ender\Security\Principal;
 use InvalidArgumentException;
@@ -24,7 +25,12 @@ final class AuthorizationChecker
 
     public function IsGranted(Principal $Principal, string $Permission, mixed $Subject = null): bool
     {
-        if ($Permission === '') { throw new InvalidArgumentException('Permission cannot be empty.'); }
+        if ($Permission === '') {
+            throw ExceptionMessages::Attach(
+                new InvalidArgumentException('Permission cannot be empty.'),
+                'ender.security.permission_required',
+            );
+        }
         $Grant = in_array($Permission, $this->Provider->GetPermissions($Principal), true);
         foreach ($this->Voters as $Voter) {
             $Decision = $Voter->Vote($Principal, $Permission, $Subject);

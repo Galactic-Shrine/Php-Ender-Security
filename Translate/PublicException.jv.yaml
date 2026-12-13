@@ -1,0 +1,5 @@
+ender.security.access_denied: "Akses iku ditolak."
+ender.security.permission_names_invalid: "Nama izin iku tidak sah."
+ender.security.permission_required: "Aku iku dibutuhkan izin."
+ender.security.role_names_invalid: "Nama peran iku tidak sah."
+ender.security.role_required: "Ing peran iku dibutuhkan."

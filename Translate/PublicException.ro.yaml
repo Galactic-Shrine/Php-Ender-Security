@@ -1,0 +1,5 @@
+ender.security.access_denied: "Acces interzis."
+ender.security.permission_names_invalid: "Un nume de permisiune este invalid."
+ender.security.permission_required: "Este necesară o permisiune."
+ender.security.role_names_invalid: "Un nume de rol este invalid."
+ender.security.role_required: "Este necesar un rol."

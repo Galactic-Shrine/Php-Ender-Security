@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Rochtain a dhiúltú.</text>
+  <text key="ender.security.permission_names_invalid">Tá ainm ceada neamhbhailí.</text>
+  <text key="ender.security.permission_required">Tá cead ag teastáil.</text>
+  <text key="ender.security.role_names_invalid">Tá rólainm neamhbhailí.</text>
+  <text key="ender.security.role_required">Tá ról ag teastáil.</text>
+</translations>

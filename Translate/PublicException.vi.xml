@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Không cho phép truy cập.</text>
+  <text key="ender.security.permission_names_invalid">Tên sự cho phép không hợp lệ.</text>
+  <text key="ender.security.permission_required">Cần có sự cho phép.</text>
+  <text key="ender.security.role_names_invalid">Tên vai trò không hợp lệ.</text>
+  <text key="ender.security.role_required">Cần có một vai trò.</text>
+</translations>

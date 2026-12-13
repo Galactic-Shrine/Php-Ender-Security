@@ -1,0 +1,5 @@
+ender.security.access_denied: "Доступ запрещен."
+ender.security.permission_names_invalid: "Имя разрешения является недействительным."
+ender.security.permission_required: "Требуется разрешение."
+ender.security.role_names_invalid: "Название роли недействительно."
+ender.security.role_required: "Требуется роль."

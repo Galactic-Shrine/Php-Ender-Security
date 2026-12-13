@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied">
+        <source>ender.security.access_denied</source>
+        <target>Дастрасӣ рад шуд.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid">
+        <source>ender.security.permission_names_invalid</source>
+        <target>Номи иҷозат нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.permission_required">
+        <source>ender.security.permission_required</source>
+        <target>Иҷозат зарур аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.role_names_invalid">
+        <source>ender.security.role_names_invalid</source>
+        <target>Номи нақш нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.security.role_required">
+        <source>ender.security.role_required</source>
+        <target>Нақш ҳатмист.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

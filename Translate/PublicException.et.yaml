@@ -1,0 +1,5 @@
+ender.security.access_denied: "Juurdepääs keelatud."
+ender.security.permission_names_invalid: "Loa nimi on vigane."
+ender.security.permission_required: "Vajalik on luba."
+ender.security.role_names_invalid: "Rollinimi on vigane."
+ender.security.role_required: "Vajalik on roll."

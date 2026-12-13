@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">L’accés es refusat.</text>
+  <text key="ender.security.permission_names_invalid">Lo nom de l&#x27;autorizacion es invalid.</text>
+  <text key="ender.security.permission_required">Se pòt demandar un permission.</text>
+  <text key="ender.security.role_names_invalid">Un nom es inexistent.</text>
+  <text key="ender.security.role_required">Un rol es necessari.</text>
+</translations>

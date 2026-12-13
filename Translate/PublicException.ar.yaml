@@ -1,0 +1,5 @@
+ender.security.access_denied: "رُفض الوصول."
+ender.security.permission_names_invalid: "اسم الاذن باطل"
+ender.security.permission_required: "الاذن مطلوب."
+ender.security.role_names_invalid: "اسم الدور باطل"
+ender.security.role_required: "ولا بد من القيام بدور."

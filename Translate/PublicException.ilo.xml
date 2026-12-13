@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Agtawenak idi iti negasion.</text>
+  <text key="ender.security.permission_names_invalid">Agtawenak idi iti in-law a permission.</text>
+  <text key="ender.security.permission_required">Agbiruk iti permission.</text>
+  <text key="ender.security.role_names_invalid">Inbagana ti nagan ti nagan ti Inbagana.</text>
+  <text key="ender.security.role_required">Agbiruk iti role.</text>
+</translations>

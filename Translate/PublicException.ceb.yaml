@@ -1,0 +1,5 @@
+ender.security.access_denied: "Kini ang access nga negasyon."
+ender.security.permission_names_invalid: "Ang usa ka ngalan sa mga permission mao ang invalid."
+ender.security.permission_required: "Ang mga permission mao ang kinahanglan."
+ender.security.role_names_invalid: "Ang ngalan mao ang invalid."
+ender.security.role_required: "Ang mga role mao ang kailangan."

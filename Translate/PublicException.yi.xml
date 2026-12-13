@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">אין די גישה.</text>
+  <text key="ender.security.permission_names_invalid">דער שמו אין אישור.</text>
+  <text key="ender.security.permission_required">אין די רשיון.</text>
+  <text key="ender.security.role_names_invalid">דער שמו אין אפקט.</text>
+  <text key="ender.security.role_required">זכות תפקיד איז.</text>
+</translations>

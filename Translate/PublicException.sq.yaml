@@ -1,0 +1,5 @@
+ender.security.access_denied: "Ndalohet hyrja."
+ender.security.permission_names_invalid: "Emri i të drejtës është i pavlefshëm."
+ender.security.permission_required: "Kërkohet një leje."
+ender.security.role_names_invalid: "Një rol është i pavlefshëm."
+ender.security.role_required: "Kërkohet një rol."

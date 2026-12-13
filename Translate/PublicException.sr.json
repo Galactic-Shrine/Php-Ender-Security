@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Приступ је одбијен.",
+  "ender.security.permission_names_invalid": "Име дозволе је немогуће.",
+  "ender.security.permission_required": "Потребна је дозвола.",
+  "ender.security.role_names_invalid": "Име улога је немогуће.",
+  "ender.security.role_required": "Потребна је улога."
+}

@@ -1,0 +1,5 @@
+ender.security.access_denied: "Ukulungiswa."
+ender.security.permission_names_invalid: "I-Name ye-Lisence ye-Name ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence ye-Lisence."
+ender.security.permission_required: "Ukucaciswa umzekelo."
+ender.security.role_names_invalid: "I-Name ye-Role ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name ye-Name."
+ender.security.role_required: "I-Role ye-Role ye-Role ye-Role"

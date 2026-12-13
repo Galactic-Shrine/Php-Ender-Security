@@ -1,0 +1,5 @@
+ender.security.access_denied: "pristup je odbijen."
+ender.security.permission_names_invalid: "Ime dozvole je nevažeće."
+ender.security.permission_required: "Potrebna je dozvola."
+ender.security.role_names_invalid: "Njegovo ime je nevažeće."
+ender.security.role_required: "Potrebna je uloga."

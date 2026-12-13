@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">存取遭拒。</text>
+  <text key="ender.security.permission_names_invalid">權限名稱不合法。</text>
+  <text key="ender.security.permission_required">需要得到批准。</text>
+  <text key="ender.security.role_names_invalid">角色名稱無效。</text>
+  <text key="ender.security.role_required">有需要出一角色.</text>
+</translations>

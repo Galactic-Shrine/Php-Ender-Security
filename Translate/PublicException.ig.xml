@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Ọ bụrụ na ị na-ekwu.</text>
+  <text key="ender.security.permission_names_invalid">Ọ bụrụ na a na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ na-akpọ.</text>
+  <text key="ender.security.permission_required">Ọ bụrụ na ị nwere ike ịbụ a permission.</text>
+  <text key="ender.security.role_names_invalid">N&#x27;ihi na a n&#x27;ihi na a n&#x27;ihi na a n&#x27;ihi na a n&#x27;ihi na a.</text>
+  <text key="ender.security.role_required">Ọ bụrụ na ị na-ekwu a role.</text>
+</translations>

@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Pääsy kielletty.",
+  "ender.security.permission_names_invalid": "Lupanimi on virheellinen.",
+  "ender.security.permission_required": "Tarvitsemme luvan.",
+  "ender.security.role_names_invalid": "Roolinimi on virheellinen.",
+  "ender.security.role_required": "Tarvitaan rooli."
+}

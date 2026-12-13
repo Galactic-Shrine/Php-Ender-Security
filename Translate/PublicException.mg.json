@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Ny fidirana dia voafetra.",
+  "ender.security.permission_names_invalid": "Ny anaran'ny fahazoan-dalana dia tsy misy.",
+  "ender.security.permission_required": "Ny fahazoan-dàlana dia ilaina.",
+  "ender.security.role_names_invalid": "Ny anaran'ny mpilalao dia tsy misy.",
+  "ender.security.role_required": "Tsy maintsy misy ny anjara."
+}

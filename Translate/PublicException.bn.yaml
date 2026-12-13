@@ -1,0 +1,5 @@
+ender.security.access_denied: "ব্যবহারাধিকার প্রত্যাখ্যাত।"
+ender.security.permission_names_invalid: "একটি অবৈধ অনুমতি ।"
+ender.security.permission_required: "একটি অনুমতি প্রয়োজন।"
+ender.security.role_names_invalid: "একটি ভূমিকার নাম বৈধ নয়।"
+ender.security.role_required: "একটি ভূমিকা প্রয়োজন।"

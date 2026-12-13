@@ -1,0 +1,5 @@
+ender.security.access_denied: "Prístup zamietnutý."
+ender.security.permission_names_invalid: "Meno povolenia je neplatné."
+ender.security.permission_required: "Vyžaduje sa povolenie."
+ender.security.role_names_invalid: "Meno role je neplatné."
+ender.security.role_required: "Je potrebná úloha."

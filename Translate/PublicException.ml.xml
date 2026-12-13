@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Access നിഷേധിച്ചു</text>
+  <text key="ender.security.permission_names_invalid">ഒരു അനുവദത്തിന്റെ പേര് അവിശ്വസനീയമാണ്.</text>
+  <text key="ender.security.permission_required">ഒരു അനുവാദം ആവശ്യമാണ്.</text>
+  <text key="ender.security.role_names_invalid">ഒരു പേരിൽ ഒരു പേരിൽ അവിശ്വാസമാണ്.</text>
+  <text key="ender.security.role_required">ഒരു ρόλος ആവശ്യമാണ്.</text>
+</translations>

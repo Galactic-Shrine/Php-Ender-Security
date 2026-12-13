@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Достъпът отказан.</text>
+  <text key="ender.security.permission_names_invalid">Името на разрешението е невалидно.</text>
+  <text key="ender.security.permission_required">Необходимо е разрешение.</text>
+  <text key="ender.security.role_names_invalid">Името на ролята е невалидно.</text>
+  <text key="ender.security.role_required">Необходима е роля.</text>
+</translations>

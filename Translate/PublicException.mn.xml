@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Долоо хоногийн харах.</text>
+  <text key="ender.security.permission_names_invalid">Эдүүлэлт нэр нь ямар ч юм.</text>
+  <text key="ender.security.permission_required">Эдүүлбэр: Эдүүлбэр: Эдүүлбэр</text>
+  <text key="ender.security.role_names_invalid">Үнэгүй нэр юм.</text>
+  <text key="ender.security.role_required">Үнэгүй роли хэрэгтэй.</text>
+</translations>

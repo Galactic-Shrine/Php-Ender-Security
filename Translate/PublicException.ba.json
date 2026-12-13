@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Ғаризаларҙы был отклонен.",
+  "ender.security.permission_names_invalid": "Ғаризаларҙы «Йәштәр-Инициатива-Үҫеш» (",
+  "ender.security.permission_required": "Исполнитель лицензион бар.",
+  "ender.security.role_names_invalid": "Исполнитель менән именем неверным.",
+  "ender.security.role_required": "Рәсүлебеҙ былай."
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Kini ang access nga negasyon.</text>
+  <text key="ender.security.permission_names_invalid">Ang usa ka ngalan sa mga permission mao ang invalid.</text>
+  <text key="ender.security.permission_required">Ang mga permission mao ang kinahanglan.</text>
+  <text key="ender.security.role_names_invalid">Ang ngalan mao ang invalid.</text>
+  <text key="ender.security.role_required">Ang mga role mao ang kailangan.</text>
+</translations>

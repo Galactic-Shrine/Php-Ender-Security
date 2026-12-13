@@ -1,0 +1,5 @@
+ender.security.access_denied: "Aksés ieu ditolak."
+ender.security.permission_names_invalid: "Nombor anu dilarang."
+ender.security.permission_required: "Demi sasatoan anu dimaksud nyaéta permission."
+ender.security.role_names_invalid: "Nombor pangalusna téh invalid."
+ender.security.role_required: "Demi sasatoan anu dibutuhkan."

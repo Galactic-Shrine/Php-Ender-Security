@@ -1,0 +1,5 @@
+ender.security.access_denied: "Zugang verweigert."
+ender.security.permission_names_invalid: "Ein Berechtigungsname ist ungültig."
+ender.security.permission_required: "Eine Erlaubnis ist erforderlich."
+ender.security.role_names_invalid: "Ein Rollenname ist ungültig."
+ender.security.role_required: "Eine Rolle ist erforderlich."

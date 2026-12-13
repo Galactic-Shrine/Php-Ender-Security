@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Juurdepääs keelatud.</text>
+  <text key="ender.security.permission_names_invalid">Loa nimi on vigane.</text>
+  <text key="ender.security.permission_required">Vajalik on luba.</text>
+  <text key="ender.security.role_names_invalid">Rollinimi on vigane.</text>
+  <text key="ender.security.role_required">Vajalik on roll.</text>
+</translations>

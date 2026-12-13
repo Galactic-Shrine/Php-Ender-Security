@@ -1,0 +1,5 @@
+ender.security.access_denied: "Qeydiyyatdan keçdi."
+ender.security.permission_names_invalid: "Əməliyyat adı qeyd edilir."
+ender.security.permission_required: "Əməliyyat lazımdır."
+ender.security.role_names_invalid: "Bir rol adı qeydiyyatdan keçirilir."
+ender.security.role_required: "Bir rol tələb olunur."

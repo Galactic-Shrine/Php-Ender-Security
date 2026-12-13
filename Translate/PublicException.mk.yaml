@@ -1,0 +1,5 @@
+ender.security.access_denied: "Пристапот е одбиен."
+ender.security.permission_names_invalid: "Името на дозвола е невалидно."
+ender.security.permission_required: "Потребна е дозвола."
+ender.security.role_names_invalid: "Името на улогата е невалидно."
+ender.security.role_required: "Потребна е една улога."

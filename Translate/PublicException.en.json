@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Access denied.",
+  "ender.security.permission_names_invalid": "A permission name is invalid.",
+  "ender.security.permission_required": "A permission is required.",
+  "ender.security.role_names_invalid": "A role name is invalid.",
+  "ender.security.role_required": "A role is required."
+}

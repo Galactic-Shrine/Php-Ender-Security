@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Hindi ito matanggap.</text>
+  <text key="ender.security.permission_names_invalid">Walang bisa ang pangalan ng pahintulot.</text>
+  <text key="ender.security.permission_required">Kailangan ang permiso.</text>
+  <text key="ender.security.role_names_invalid">Walang bisa ang pangalan ng papel.</text>
+  <text key="ender.security.role_required">Kailangan ang isang papel.</text>
+</translations>

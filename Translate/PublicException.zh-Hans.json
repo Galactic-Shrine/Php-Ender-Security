@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "访问被拒绝。",
+  "ender.security.permission_names_invalid": "权限名称无效。",
+  "ender.security.permission_required": "需要获得许可。",
+  "ender.security.role_names_invalid": "角色名称无效。",
+  "ender.security.role_required": "需要发挥作用。"
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">การเข้าถึงถูกปฏิเสธ</text>
+  <text key="ender.security.permission_names_invalid">ชื่อที่อนุญาตไม่ถูกต้อง</text>
+  <text key="ender.security.permission_required">ต้องขออนุญาตก่อน</text>
+  <text key="ender.security.role_names_invalid">ชื่อบทบาทไม่ถูกต้อง</text>
+  <text key="ender.security.role_required">ต้องมีบทบาท</text>
+</translations>

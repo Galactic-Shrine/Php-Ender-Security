@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Wadi.</text>
+  <text key="ender.security.permission_names_invalid">Mo, Do, Do, Do, Do, Do, Do, Do, Do.</text>
+  <text key="ender.security.permission_required">Mo, Do, Do, Do, Do, Do, Do!</text>
+  <text key="ender.security.role_names_invalid">Noki: Noki: Noki: Noki: Noki: Noki: Noki</text>
+  <text key="ender.security.role_required">Mo Di Mi Do Fr Sa So</text>
+</translations>

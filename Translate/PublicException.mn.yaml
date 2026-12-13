@@ -1,0 +1,5 @@
+ender.security.access_denied: "Долоо хоногийн харах."
+ender.security.permission_names_invalid: "Эдүүлэлт нэр нь ямар ч юм."
+ender.security.permission_required: "Эдүүлбэр: Эдүүлбэр: Эдүүлбэр"
+ender.security.role_names_invalid: "Үнэгүй нэр юм."
+ender.security.role_required: "Үнэгүй роли хэрэгтэй."

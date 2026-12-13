@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "د انټرنیټ د رد.",
+  "ender.security.permission_names_invalid": "د تصدیق نام نښل کیږي.",
+  "ender.security.permission_required": "د اجازه اړتیا لري.",
+  "ender.security.role_names_invalid": "د کارنامې نام نښل کیږي.",
+  "ender.security.role_required": "د رنګ اړتیا لري."
+}

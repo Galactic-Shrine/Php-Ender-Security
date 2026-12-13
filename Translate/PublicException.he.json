@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "הגישה נדחתה.",
+  "ender.security.permission_names_invalid": "שם רשות הוא בלתי חוקי.",
+  "ender.security.permission_required": "נדרשת רשות.",
+  "ender.security.role_names_invalid": "שם תפקיד הוא לא חוקי.",
+  "ender.security.role_required": "נדרש תפקיד."
+}

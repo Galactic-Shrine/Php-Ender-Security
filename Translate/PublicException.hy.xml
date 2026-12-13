@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Հաղթանակը հրաժարվել է.</text>
+  <text key="ender.security.permission_names_invalid">Անունը թույլ է անպայման.</text>
+  <text key="ender.security.permission_required">Անհրաժեշտ է թույլ տալ.</text>
+  <text key="ender.security.role_names_invalid">Աշխատանքային անունը անպայման է.</text>
+  <text key="ender.security.role_required">Աշխատանքը անհրաժեշտ է.</text>
+</translations>

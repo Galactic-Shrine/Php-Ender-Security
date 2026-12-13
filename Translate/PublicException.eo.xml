@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Aliro neis.</text>
+  <text key="ender.security.permission_names_invalid">La nomo de la permesilo estas malvalida.</text>
+  <text key="ender.security.permission_required">La permeso estas necesa.</text>
+  <text key="ender.security.role_names_invalid">Ĝia nomo estas malvalida.</text>
+  <text key="ender.security.role_required">La rolo estas necesa.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Pääsy kielletty.</text>
+  <text key="ender.security.permission_names_invalid">Lupanimi on virheellinen.</text>
+  <text key="ender.security.permission_required">Tarvitsemme luvan.</text>
+  <text key="ender.security.role_names_invalid">Roolinimi on virheellinen.</text>
+  <text key="ender.security.role_required">Tarvitaan rooli.</text>
+</translations>

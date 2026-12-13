@@ -1,0 +1,5 @@
+ender.security.access_denied: "Agtawenak idi iti negasion."
+ender.security.permission_names_invalid: "Agtawenak idi iti in-law a permission."
+ender.security.permission_required: "Agbiruk iti permission."
+ender.security.role_names_invalid: "Inbagana ti nagan ti nagan ti Inbagana."
+ender.security.role_required: "Agbiruk iti role."

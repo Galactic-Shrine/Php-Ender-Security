@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">انڪار ڪيو ويو.</text>
+  <text key="ender.security.permission_names_invalid">هڪ اجازت نام معذور آهي.</text>
+  <text key="ender.security.permission_required">اجازت لازم آهي.</text>
+  <text key="ender.security.role_names_invalid">هڪ نقش جو نام ڪوئي آهي.</text>
+  <text key="ender.security.role_required">هڪ نقش ضرورت آهي.</text>
+</translations>

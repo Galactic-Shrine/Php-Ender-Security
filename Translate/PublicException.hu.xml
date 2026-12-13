@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Hozzáférés megtagadva.</text>
+  <text key="ender.security.permission_names_invalid">Az engedély neve érvénytelen.</text>
+  <text key="ender.security.permission_required">Engedélyt kell kérni.</text>
+  <text key="ender.security.role_names_invalid">A szerepnév érvénytelen.</text>
+  <text key="ender.security.role_required">Szükség van egy szerepre.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">access નક્કી કરવામાં આવી છે.</text>
+  <text key="ender.security.permission_names_invalid">અત્યાર સુધીમાં કૉંગ્રેસના પ્રમુખ તરીકે ઓળખાય છે.</text>
+  <text key="ender.security.permission_required">સપ્તાહની સપ્તાહની સપ્તાહની સપ્તાહની સપ્તાહની સપ્તાહ છે.</text>
+  <text key="ender.security.role_names_invalid">આ પ્રકારના નામનું નામ invalid છે.</text>
+  <text key="ender.security.role_required">આ એક રકમ છે આ એક રકમ છે.</text>
+</translations>

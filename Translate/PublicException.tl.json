@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Hindi ito matanggap.",
+  "ender.security.permission_names_invalid": "Walang bisa ang pangalan ng pahintulot.",
+  "ender.security.permission_required": "Kailangan ang permiso.",
+  "ender.security.role_names_invalid": "Walang bisa ang pangalan ng papel.",
+  "ender.security.role_required": "Kailangan ang isang papel."
+}

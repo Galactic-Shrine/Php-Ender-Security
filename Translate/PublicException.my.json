@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "လက်မှတ်တံဆိပ်",
+  "ender.security.permission_names_invalid": "လျှပ်စစ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်မှတ်တံဆိပ်",
+  "ender.security.permission_required": "သို့မဟုတ်အခွင့်အခွင့်အခွင့်အခွင့်အခွင့်",
+  "ender.security.role_names_invalid": "အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ invalid.",
+  "ender.security.role_required": "တစ်ဦးက rol ကိုလိုအပ်ပါသည်။"
+}

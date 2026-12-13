@@ -1,0 +1,5 @@
+ender.security.access_denied: "De oankomst wurdt neamd."
+ender.security.permission_names_invalid: "De titel is in nije."
+ender.security.permission_required: "Der is in toestemming gebrûk."
+ender.security.role_names_invalid: "De titel is in neiging."
+ender.security.role_required: "De rol is gjin behoort."

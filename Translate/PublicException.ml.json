@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Access നിഷേധിച്ചു",
+  "ender.security.permission_names_invalid": "ഒരു അനുവദത്തിന്റെ പേര് അവിശ്വസനീയമാണ്.",
+  "ender.security.permission_required": "ഒരു അനുവാദം ആവശ്യമാണ്.",
+  "ender.security.role_names_invalid": "ഒരു പേരിൽ ഒരു പേരിൽ അവിശ്വാസമാണ്.",
+  "ender.security.role_required": "ഒരു ρόλος ആവശ്യമാണ്."
+}

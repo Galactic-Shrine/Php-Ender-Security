@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Toegang geweigerd.",
+  "ender.security.permission_names_invalid": "Een toestemmingsnaam is ongeldig.",
+  "ender.security.permission_required": "Een toestemming is vereist.",
+  "ender.security.role_names_invalid": "Een rolnaam is ongeldig.",
+  "ender.security.role_required": "Er is een rol nodig."
+}

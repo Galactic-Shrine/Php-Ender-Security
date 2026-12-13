@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Akses ditolak.</text>
+  <text key="ender.security.permission_names_invalid">Sebuah nama izin tidak valid.</text>
+  <text key="ender.security.permission_required">Perlu izin.</text>
+  <text key="ender.security.role_names_invalid">Sebuah nama peran tidak valid.</text>
+  <text key="ender.security.role_required">Sebuah peran diperlukan.</text>
+</translations>

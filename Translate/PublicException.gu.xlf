@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.security.access_denied" xml:space="preserve"><source>Access denied.</source><target>access નક્કી કરવામાં આવી છે.</target></trans-unit>
+      <trans-unit id="ender.security.permission_names_invalid" xml:space="preserve"><source>A permission name is invalid.</source><target>અત્યાર સુધીમાં કૉંગ્રેસના પ્રમુખ તરીકે ઓળખાય છે.</target></trans-unit>
+      <trans-unit id="ender.security.permission_required" xml:space="preserve"><source>A permission is required.</source><target>સપ્તાહની સપ્તાહની સપ્તાહની સપ્તાહની સપ્તાહની સપ્તાહ છે.</target></trans-unit>
+      <trans-unit id="ender.security.role_names_invalid" xml:space="preserve"><source>A role name is invalid.</source><target>આ પ્રકારના નામનું નામ invalid છે.</target></trans-unit>
+      <trans-unit id="ender.security.role_required" xml:space="preserve"><source>A role is required.</source><target>આ એક રકમ છે આ એક રકમ છે.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.security.access_denied">Дастрасӣ рад шуд.</text>
+  <text key="ender.security.permission_names_invalid">Номи иҷозат нодуруст аст.</text>
+  <text key="ender.security.permission_required">Иҷозат зарур аст.</text>
+  <text key="ender.security.role_names_invalid">Номи нақш нодуруст аст.</text>
+  <text key="ender.security.role_required">Нақш ҳатмист.</text>
+</translations>

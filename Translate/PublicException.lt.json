@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Prisijungimas neleistas.",
+  "ender.security.permission_names_invalid": "Leidimo pavadinimas neteisingas.",
+  "ender.security.permission_required": "Leidimas reikalingas.",
+  "ender.security.role_names_invalid": "Vaidmens vardas neteisingas.",
+  "ender.security.role_required": "Vaidmuo yra būtinas."
+}

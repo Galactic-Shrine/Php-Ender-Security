@@ -1,0 +1,5 @@
+ender.security.access_denied: "Acesso negado."
+ender.security.permission_names_invalid: "Um nome de permissão é inválido."
+ender.security.permission_required: "É necessária uma permissão."
+ender.security.role_names_invalid: "Um nome de papel é inválido."
+ender.security.role_required: "É necessário um papel."

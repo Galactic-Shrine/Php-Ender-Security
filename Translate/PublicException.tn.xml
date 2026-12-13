@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">O nama</text>
+  <text key="ender.security.permission_names_invalid">O nama ya go ya go ya go.</text>
+  <text key="ender.security.permission_required">O nama</text>
+  <text key="ender.security.role_names_invalid">O nama go go go go go.</text>
+  <text key="ender.security.role_required">O nama</text>
+</translations>

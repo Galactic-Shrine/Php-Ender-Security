@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Dat gëtt negéiert.",
+  "ender.security.permission_names_invalid": "D'Namen vun der Autorisatioun ass invalid.",
+  "ender.security.permission_required": "Et gëtt een Autorisatioun gebraucht.",
+  "ender.security.role_names_invalid": "D'Rollname ass invalid.",
+  "ender.security.role_required": "Et gëtt eng Rolle verpflichtet."
+}

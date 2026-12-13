@@ -1,0 +1,5 @@
+ender.security.access_denied: "Akses ditolak."
+ender.security.permission_names_invalid: "Nama izin tidak sah."
+ender.security.permission_required: "Izin diperlukan."
+ender.security.role_names_invalid: "Nama peran tidak sah."
+ender.security.role_required: "Peran diperlukan."

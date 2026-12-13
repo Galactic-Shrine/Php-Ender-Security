@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "El accesu ye negáu.",
+  "ender.security.permission_names_invalid": "Un nome de permisu ye invalida.",
+  "ender.security.permission_required": "Un permisu ye necesariu.",
+  "ender.security.role_names_invalid": "Un nome de rol ye invalidá.",
+  "ender.security.role_required": "Un papel ye necesariu."
+}

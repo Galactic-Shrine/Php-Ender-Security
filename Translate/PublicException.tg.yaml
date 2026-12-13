@@ -1,0 +1,5 @@
+ender.security.access_denied: "Дастрасӣ рад шуд."
+ender.security.permission_names_invalid: "Номи иҷозат нодуруст аст."
+ender.security.permission_required: "Иҷозат зарур аст."
+ender.security.role_names_invalid: "Номи нақш нодуруст аст."
+ender.security.role_required: "Нақш ҳатмист."

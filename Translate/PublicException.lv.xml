@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Piekļuve liegta.</text>
+  <text key="ender.security.permission_names_invalid">Atļaujas nosaukums nav derīgs.</text>
+  <text key="ender.security.permission_required">Ir vajadzīga atļauja.</text>
+  <text key="ender.security.role_names_invalid">Lomu nosaukums nav derīgs.</text>
+  <text key="ender.security.role_required">Ir vajadzīga loma.</text>
+</translations>

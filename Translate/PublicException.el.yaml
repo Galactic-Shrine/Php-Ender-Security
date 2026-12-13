@@ -1,0 +1,5 @@
+ender.security.access_denied: "Η πρόσβαση απορρίπτεται."
+ender.security.permission_names_invalid: "Ένα όνομα άδειας είναι άκυρο."
+ender.security.permission_required: "Απαιτείται άδεια."
+ender.security.role_names_invalid: "Ένα όνομα ρόλου είναι άκυρο."
+ender.security.role_required: "Απαιτείται ένας ρόλος."

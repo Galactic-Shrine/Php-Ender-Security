@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Die toegang ontken.</text>
+  <text key="ender.security.permission_names_invalid">&#x27;N Name van die toestemming is vals.</text>
+  <text key="ender.security.permission_required">Daar is &#x27;n toestemming nodig.</text>
+  <text key="ender.security.role_names_invalid">&#x27;n rolnaam is ongeldig.</text>
+  <text key="ender.security.role_required">Daar is &#x27;n rol nodig.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">De oankomst wurdt neamd.</text>
+  <text key="ender.security.permission_names_invalid">De titel is in nije.</text>
+  <text key="ender.security.permission_required">Der is in toestemming gebrûk.</text>
+  <text key="ender.security.role_names_invalid">De titel is in neiging.</text>
+  <text key="ender.security.role_required">De rol is gjin behoort.</text>
+</translations>

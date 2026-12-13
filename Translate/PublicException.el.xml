@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">Η πρόσβαση απορρίπτεται.</text>
+  <text key="ender.security.permission_names_invalid">Ένα όνομα άδειας είναι άκυρο.</text>
+  <text key="ender.security.permission_required">Απαιτείται άδεια.</text>
+  <text key="ender.security.role_names_invalid">Ένα όνομα ρόλου είναι άκυρο.</text>
+  <text key="ender.security.role_required">Απαιτείται ένας ρόλος.</text>
+</translations>

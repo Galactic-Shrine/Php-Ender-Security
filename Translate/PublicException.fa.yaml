@@ -1,0 +1,5 @@
+ender.security.access_denied: "دسترسی انکار شده است."
+ender.security.permission_names_invalid: "یک نام اجازه بی اعتبار است."
+ender.security.permission_required: "مجوز لازم است."
+ender.security.role_names_invalid: "یک نام نقش بی اعتبار است."
+ender.security.role_required: "یک نقش لازم است."

@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Không cho phép truy cập.",
+  "ender.security.permission_names_invalid": "Tên sự cho phép không hợp lệ.",
+  "ender.security.permission_required": "Cần có sự cho phép.",
+  "ender.security.role_names_invalid": "Tên vai trò không hợp lệ.",
+  "ender.security.role_required": "Cần có một vai trò."
+}

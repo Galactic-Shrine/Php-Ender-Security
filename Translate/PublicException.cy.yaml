@@ -1,0 +1,5 @@
+ender.security.access_denied: "Ymchwiliad yn negu."
+ender.security.permission_names_invalid: "Mae'r nom o'r llwysau yn gwerthu."
+ender.security.permission_required: "Mae'r llwysau yn cael ei ddefnyddio."
+ender.security.role_names_invalid: "Mae'r rwysau yn cael ei ddefnyddio."
+ender.security.role_required: "Mae'r rol yn cael ei ddefnyddio."

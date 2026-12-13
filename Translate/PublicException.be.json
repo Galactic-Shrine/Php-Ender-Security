@@ -1,0 +1,7 @@
+{
+  "ender.security.access_denied": "Доступ адказаны.",
+  "ender.security.permission_names_invalid": "Назва дазволу невядома.",
+  "ender.security.permission_required": "Для гэтага трэба дазволіць.",
+  "ender.security.role_names_invalid": "Імёны ролі невядома.",
+  "ender.security.role_required": "І тут патрэбна роля."
+}

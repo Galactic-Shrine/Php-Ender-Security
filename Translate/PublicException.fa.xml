@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.security.access_denied">دسترسی انکار شده است.</text>
+  <text key="ender.security.permission_names_invalid">یک نام اجازه بی اعتبار است.</text>
+  <text key="ender.security.permission_required">مجوز لازم است.</text>
+  <text key="ender.security.role_names_invalid">یک نام نقش بی اعتبار است.</text>
+  <text key="ender.security.role_required">یک نقش لازم است.</text>
+</translations>

@@ -1,0 +1,5 @@
+ender.security.access_denied: "Dùn Dè an Iar."
+ender.security.permission_names_invalid: "Tha e a dèanamh permission."
+ender.security.permission_required: "Tha e permission."
+ender.security.role_names_invalid: "Tha mi a dèanamh an invalidity."
+ender.security.role_required: "Tha an role àm."
